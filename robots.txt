@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohammed-abdelwahed.github.io/nuqta-school-management/sitemap.xml
